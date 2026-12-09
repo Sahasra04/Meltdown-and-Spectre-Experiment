@@ -1,0 +1,12 @@
+Selected observations transcribed from Colab output, December 8, 2026
+Ubuntu 24.04.5 LTS
+Kernel 6.6.159+
+x86_64; Intel Xeon @ 2.20 GHz; family 6 model 79
+2 logical CPUs; KVM full virtualization
+L1d 32 KiB; L1i 32 KiB; L2 256 KiB; L3 55 MiB
+Cache line 64 bytes; GCC 13.3.0
+Meltdown: Vulnerable
+Spectre v1: Vulnerable: __user pointer sanitization and usercopy barriers only; no swapgs barriers
+Spectre v2: Vulnerable; IBPB: disabled; STIBP: disabled; PBRSB-eIBRS: Not affected; BHI: Vulnerable
+Observed boot parameters: mitigations=off retbleed=off
+No attack execution or host vulnerability verified.
